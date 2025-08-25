@@ -1,0 +1,11 @@
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\bin\x64\Debug\EmpleadosPrueba.exe.config
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\bin\x64\Debug\EmpleadosPrueba.exe
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\bin\x64\Debug\EmpleadosPrueba.pdb
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.csproj.AssemblyReference.cache
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.Consulta.resources
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.Form1.resources
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.Properties.Resources.resources
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.csproj.GenerateResource.cache
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.csproj.CoreCompileInputs.cache
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.exe
+C:\Users\temporal\Desktop\EmpleadosPrueba\EmpleadosPrueba\obj\x64\Debug\EmpleadosPrueba.pdb
